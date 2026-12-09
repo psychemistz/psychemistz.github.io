@@ -602,8 +602,8 @@ Superhuman intelligence may make knowledge abundant. It may make creativity, pro
 ## Selected references
 
 - Chiang, T. (2000). [Catching crumbs from the table](https://www.nature.com/articles/35014679). *Nature*, 405, 517.
-- [Superhuman artificial intelligence can improve human decision-making by increasing novelty](https://doi.org/10.1073/pnas.2214840120). (2023). *Proceedings of the National Academy of Sciences*, 120, e2214840120.
-- [The dual edges of AI: Advancing knowledge while reducing diversity](https://doi.org/10.1093/pnasnexus/pgaf138). (2025). *PNAS Nexus*, 4, pgaf138.
+- Shin, M., Kim, J., van Opheusden, B., & Griffiths, T. L. (2023). [Superhuman artificial intelligence can improve human decision-making by increasing novelty](https://doi.org/10.1073/pnas.2214840120). *Proceedings of the National Academy of Sciences*, 120, e2214840120.
+- Choi, S., Kang, H., Kim, N., & Kim, J. (2025). [The dual edges of AI: Advancing knowledge while reducing diversity](https://doi.org/10.1093/pnasnexus/pgaf138). *PNAS Nexus*, 4, pgaf138.
 - Perdomo, J., Zrnic, T., Mendler-Dünner, C., & Hardt, M. (2020). [Performative Prediction](https://proceedings.mlr.press/v119/perdomo20a.html). *Proceedings of the 37th International Conference on Machine Learning*, 119, 7599–7609.
 - [The Capability Approach](https://plato.stanford.edu/entries/capability-approach/). *Stanford Encyclopedia of Philosophy*.
 - [Dewey's Political Philosophy](https://plato.stanford.edu/entries/dewey-political/). *Stanford Encyclopedia of Philosophy*.

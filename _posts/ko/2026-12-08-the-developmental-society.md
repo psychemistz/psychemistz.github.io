@@ -20,11 +20,11 @@ date: 2026-12-08 10:00:00 -0500
 
 ### 1. 출발점: 테드 창과 인간의 지적 우월성의 종말
 
-테드 창(Ted Chiang)은 2000년 『Nature』에 발표한 단편소설 「식탁에서 떨어진 부스러기 줍기(Catching Crumbs from the Table)」에서 초인간들이 평범한 인간의 지적 이해 능력을 넘어서는 수준으로 과학을 발전시킨 문명을 상상한다. 인간 과학자들은 점차 독창적인 발견을 포기하고, 대신 자신들보다 우월한 지능이 이루어낸 과학적 성과를 해석하는 일에 전념하게 된다.
+테드 창(Ted Chiang)은 2000년 『Nature』에 발표한 단편소설 [「식탁에서 떨어진 부스러기 줍기(Catching Crumbs from the Table)」](https://www.nature.com/articles/35014679)에서 초인간들이 평범한 인간의 지적 이해 능력을 넘어서는 수준으로 과학을 발전시킨 문명을 상상한다. 인간 과학자들은 점차 독창적인 발견을 포기하고, 대신 자신들보다 우월한 지능이 이루어낸 과학적 성과를 해석하는 일에 전념하게 된다.
 
 알파고 이후 프로 바둑의 발전은 이러한 시나리오가 부분적으로 현실화된 사례라고 볼 수 있다.
 
-인간 기사들은 인공지능으로부터 학습함으로써 더욱 강해졌다. 그러나 무엇이 뛰어난 수인지를 판단하는 권위는 점차 인간 전문가에게서 벗어나고 있다. 실증 연구에 따르면 초인간적 수준의 바둑 인공지능이 도입된 이후 인간의 의사결정 능력은 향상되었지만, 프로 기사들의 전략적 다양성은 감소하기도 했다.
+인간 기사들은 인공지능으로부터 학습함으로써 더욱 강해졌다. 그러나 무엇이 뛰어난 수인지를 판단하는 권위는 점차 인간 전문가에게서 벗어나고 있다. 실증 연구에 따르면 초인간적 수준의 바둑 인공지능이 도입된 이후 [인간의 의사결정 능력은 향상되었지만](https://doi.org/10.1073/pnas.2214840120), [프로 기사들의 전략적 다양성은 감소하기도 했다](https://doi.org/10.1093/pnasnexus/pgaf138).
 
 이는 다음과 같은 근본적인 구분을 드러낸다.
 
@@ -152,7 +152,7 @@ date: 2026-12-08 10:00:00 -0500
 
 더욱 중요한 것은 인공지능 시스템이 이후 자신의 성과를 평가하는 기준이 되는 인간의 선호 자체를 변화시킬 수도 있다는 점이다.
 
-이와 관련된 메커니즘은 이미 수행적 예측(performative prediction)에 관한 연구에서 논의되고 있다. 예측에 근거한 의사결정이 해당 예측이 설명하려던 현상 자체를 변화시키는 것이다.
+이와 관련된 메커니즘은 이미 [수행적 예측(performative prediction)](https://proceedings.mlr.press/v119/perdomo20a.html)에 관한 연구에서 논의되고 있다. 예측에 근거한 의사결정이 해당 예측이 설명하려던 현상 자체를 변화시키는 것이다.
 
 더 큰 위험은 사회가 그 바람직함이 의식적으로 검토된 적 없는 자기강화적 균형 상태로 수렴할 수 있다는 데 있다.
 
@@ -210,7 +210,7 @@ date: 2026-12-08 10:00:00 -0500
 
 따라서 인간 발달 사회는 바람직한 삶의 형태를 규정하는 것과 개인이 자신의 삶을 의미 있게 결정할 수 있는 조건을 마련하는 것을 구분해야 한다.
 
-이러한 입장은 아마르티아 센(Amartya Sen)과 마사 누스바움(Martha Nussbaum)이 발전시킨 역량 접근법(capability approach)과 상당 부분 맞닿아 있다. 역량 접근법은 개인이 보유한 자원이나 이미 성취한 결과만이 아니라, 자신이 가치 있다고 여기는 삶의 방식을 실현할 수 있는 실질적인 기회를 강조한다.
+이러한 입장은 아마르티아 센(Amartya Sen)과 마사 누스바움(Martha Nussbaum)이 발전시킨 [역량 접근법(capability approach)](https://plato.stanford.edu/entries/capability-approach/)과 상당 부분 맞닿아 있다. 역량 접근법은 개인이 보유한 자원이나 이미 성취한 결과만이 아니라, 자신이 가치 있다고 여기는 삶의 방식을 실현할 수 있는 실질적인 기회를 강조한다.
 
 그러나 인간 발달 사회는 지능 자체가 개인의 선호와 평가 능력을 변화시킬 가능성까지 추가로 고려해야 한다.
 
@@ -264,7 +264,7 @@ date: 2026-12-08 10:00:00 -0500
 
 **서로를 필요로 하지 않게 되더라도, 서로의 존재에서 가치를 발견할 수 있도록 하는 것이다.**
 
-이는 교육과 사회생활이 근본적으로 공유된 경험과 의사소통에 기반한다고 보았던 존 듀이(John Dewey)의 사상과도 맞닿아 있다.
+이는 교육과 사회생활이 근본적으로 공유된 경험과 의사소통에 기반한다고 보았던 [존 듀이(John Dewey)의 사상](https://plato.stanford.edu/entries/dewey-political/)과도 맞닿아 있다.
 
 그러나 문화적·정신적 결속이 강요된 획일성으로 변해서는 안 된다.
 
@@ -614,8 +614,8 @@ date: 2026-12-08 10:00:00 -0500
 ## 참고문헌
 
 - Chiang, T. (2000). [Catching crumbs from the table](https://www.nature.com/articles/35014679). *Nature*, 405, 517.
-- [Superhuman artificial intelligence can improve human decision-making by increasing novelty](https://doi.org/10.1073/pnas.2214840120). (2023). *Proceedings of the National Academy of Sciences*, 120, e2214840120.
-- [The dual edges of AI: Advancing knowledge while reducing diversity](https://doi.org/10.1093/pnasnexus/pgaf138). (2025). *PNAS Nexus*, 4, pgaf138.
+- Shin, M., Kim, J., van Opheusden, B., & Griffiths, T. L. (2023). [Superhuman artificial intelligence can improve human decision-making by increasing novelty](https://doi.org/10.1073/pnas.2214840120). *Proceedings of the National Academy of Sciences*, 120, e2214840120.
+- Choi, S., Kang, H., Kim, N., & Kim, J. (2025). [The dual edges of AI: Advancing knowledge while reducing diversity](https://doi.org/10.1093/pnasnexus/pgaf138). *PNAS Nexus*, 4, pgaf138.
 - Perdomo, J., Zrnic, T., Mendler-Dünner, C., & Hardt, M. (2020). [Performative Prediction](https://proceedings.mlr.press/v119/perdomo20a.html). *Proceedings of the 37th International Conference on Machine Learning*, 119, 7599–7609.
 - [The Capability Approach](https://plato.stanford.edu/entries/capability-approach/). *Stanford Encyclopedia of Philosophy*.
 - [Dewey's Political Philosophy](https://plato.stanford.edu/entries/dewey-political/). *Stanford Encyclopedia of Philosophy*.
