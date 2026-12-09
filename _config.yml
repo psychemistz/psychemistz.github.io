@@ -92,6 +92,7 @@ include:
 exclude:
   - "*.sublime-project"
   - CV
+  - blog
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
@@ -142,6 +143,27 @@ kramdown:
 # Outputting
 permalink: /:categories/:title/
 timezone: # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+
+defaults:
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+  - scope:
+      path: "_posts/en"
+      type: posts
+    values:
+      lang: en
+      permalink: /blog/en/:title/
+  - scope:
+      path: "_posts/ko"
+      type: posts
+    values:
+      lang: ko
+      permalink: /blog/ko/:title/
 
 
 # Plugins
