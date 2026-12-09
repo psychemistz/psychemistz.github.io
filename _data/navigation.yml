@@ -5,6 +5,8 @@ main:
   - title: "Publications"
     url: /publications/
   - title: "Blog"
-    url: /blog/
+    url: /blog/en/
+  - title: "블로그"
+    url: /blog/ko/
   - title: "CV"
     url: /files/cv.pdf
