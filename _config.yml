@@ -92,7 +92,6 @@ include:
 exclude:
   - "*.sublime-project"
   - CV
-  - blog
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
