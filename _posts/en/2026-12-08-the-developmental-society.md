@@ -1,6 +1,7 @@
 ---
 title: "The Developmental Society"
 excerpt: "Human flourishing, collective autonomy, and civilizational self-correction in the age of superhuman intelligence"
+date: 2026-12-08 10:00:00 -0500
 ---
 
 *Human flourishing, collective autonomy, and civilizational self-correction in the age of superhuman intelligence*
