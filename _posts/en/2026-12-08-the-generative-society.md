@@ -2,6 +2,7 @@
 title: "The Generative Society: Governable Recursive Self-Improvement and the Co-Development of Human Agency"
 excerpt: "A theoretical framework for the relationship between artificial capability, evaluative independence, and human autonomy"
 date: 2026-12-08 09:00:00 -0500
+math: true
 ---
 
 **A theoretical framework for the relationship between artificial capability, evaluative independence, and human autonomy**
@@ -202,39 +203,39 @@ The relevant question is therefore not whether RSI universally satisfies a contr
 
 ### 4.3. A conditional verification bound
 
-Let \(x_t\) represent a measurable state of the system at time \(t\), and let \(g_j(x)\) represent a constraint-violation function. Acceptable operation requires:
+Let $$x_t$$ represent a measurable state of the system at time $$t$$, and let $$g_j(x)$$ represent a constraint-violation function. Acceptable operation requires:
 
-\[
+$$
 g_j(x)\leq 0.
-\]
+$$
 
-Suppose an evaluator estimates the current violation measure as \(\hat g_j(x_t)\), with an error bounded by \(\epsilon_j\). Assume that \(g_j\) is Lipschitz continuous over the region of changes under consideration, with constant \(K_j\).
+Suppose an evaluator estimates the current violation measure as $$\hat g_j(x_t)$$, with an error bounded by $$\epsilon_j$$. Assume that $$g_j$$ is Lipschitz continuous over the region of changes under consideration, with constant $$K_j$$.
 
-If the system can change by at most \(v\) state-distance units per time step and independent verification requires \(d\) steps, the total unverified change is bounded by \(vd\). By the Lipschitz assumption:
+If the system can change by at most $$v$$ state-distance units per time step and independent verification requires $$d$$ steps, the total unverified change is bounded by $$vd$$. By the Lipschitz assumption:
 
-\[
+$$
 g_j(x_{t+d})
 \leq
 \hat g_j(x_t)+\epsilon_j+K_jvd.
-\]
+$$
 
 Define the current estimated safety margin:
 
-\[
+$$
 m_j=-\hat g_j(x_t).
-\]
+$$
 
 A sufficient condition for preserving the specified constraint during the verification interval is:
 
-\[
+$$
 \boxed{\epsilon_j+K_jvd\leq m_j.}
-\]
+$$
 
-For positive \(K_j\) and \(d\), this implies the conditional rate limit:
+For positive $$K_j$$ and $$d$$, this implies the conditional rate limit:
 
-\[
+$$
 \boxed{v\leq\frac{m_j-\epsilon_j}{K_jd}.}
-\]
+$$
 
 This is an elementary robust bound, not a new theorem about arbitrary self-modifying systems. Its usefulness lies in identifying the quantities that an operational oversight process would need to estimate and maintain.
 
@@ -248,30 +249,30 @@ Consequently, the inequality should be understood as a conditional certification
 
 The previous bound treats several quantities as fixed. The co-development problem arises because they can change as a consequence of automation and system improvement.
 
-Let \(c_t\) represent human evaluative competence, \(h_t\) the proportion of relevant evaluation opportunities devoted to independent human practice, and \(Q_t\) the capacity of the evaluation infrastructure.
+Let $$c_t$$ represent human evaluative competence, $$h_t$$ the proportion of relevant evaluation opportunities devoted to independent human practice, and $$Q_t$$ the capacity of the evaluation infrastructure.
 
 A stylized competence model is:
 
-\[
+$$
 c_{t+1}
 =
 c_t+\eta h_t(1-c_t)
 -\delta(1-h_t)(c_t-c_{\min}),
-\]
+$$
 
-where \(\eta\) represents learning through structured practice, \(\delta\) represents loss of competence during delegation, and \(c_{\min}\) represents a baseline level of retained competence. With appropriately restricted parameters and initial conditions, the state remains between \(c_{\min}\) and one.
+where $$\eta$$ represents learning through structured practice, $$\delta$$ represents loss of competence during delegation, and $$c_{\min}$$ represents a baseline level of retained competence. With appropriately restricted parameters and initial conditions, the state remains between $$c_{\min}$$ and one.
 
 This model formalizes the intuition that independent practice can preserve competence while extensive delegation may reduce it. It is a hypothesis about competence dynamics, not a parameterization established by existing human–AI studies.
 
 Verification capacity can likewise depend on the division of labor between human and automated evaluation. For example, one might approximate effective throughput by:
 
-\[
+$$
 \mu_t
 =
 Q_t\big[(1-h_t)s_A+h_ts_H(c_t)\big],
-\]
+$$
 
-where \(s_A\) is automated review throughput and \(s_H(c_t)\) represents human throughput as a function of competence.
+where $$s_A$$ is automated review throughput and $$s_H(c_t)$$ represents human throughput as a function of competence.
 
 Verification delay will also depend on the rate at which new changes require review, the severity of those changes, and how review tasks are scheduled. Thus, a realistic model must account for queueing and selective verification rather than simply assuming that more evaluators always reduce delay.
 
@@ -283,58 +284,58 @@ The effect of automation on governable convergence therefore cannot be determine
 
 ### 4.5. A conditional co-development threshold
 
-To illustrate the dynamic implication, suppose the sensitivity of system behavior to changes grows at rate \(\alpha\), the magnitude of proposed unverified modifications grows at rate \(\gamma\), and effective verification capacity grows at rate \(\beta\).
+To illustrate the dynamic implication, suppose the sensitivity of system behavior to changes grows at rate $$\alpha$$, the magnitude of proposed unverified modifications grows at rate $$\gamma$$, and effective verification capacity grows at rate $$\beta$$.
 
 Under a simplified constant-composition setting:
 
-\[
+$$
 K_t=K_0e^{\alpha t},
-\]
+$$
 
-\[
+$$
 v_t=v_0e^{\gamma t},
-\]
+$$
 
-\[
+$$
 d_t=d_0e^{-\beta t}.
-\]
+$$
 
 Assume temporarily that the available safety margin and evaluation uncertainty remain constant and that the bounds remain valid.
 
 The certification condition becomes:
 
-\[
+$$
 \epsilon+K_0v_0d_0e^{(\alpha+\gamma-\beta)t}\leq m.
-\]
+$$
 
 If:
 
-\[
+$$
 \beta\geq\alpha+\gamma,
-\]
+$$
 
 the accumulated-change term does not increase over time. An initially satisfied certification condition therefore remains satisfied under these assumptions.
 
 If:
 
-\[
+$$
 \beta<\alpha+\gamma,
-\]
+$$
 
-the accumulated-change term increases exponentially. Provided \(m>\epsilon\) and the condition is initially satisfied, it will cease to hold after a finite period.
+the accumulated-change term increases exponentially. Provided $$m>\epsilon$$ and the condition is initially satisfied, it will cease to hold after a finite period.
 
 The resulting horizon is:
 
-\[
+$$
 T=
 \frac{
 \ln[(m-\epsilon)/(K_0v_0d_0)]
 }{
 \alpha+\gamma-\beta
 }.
-\]
+$$
 
-This is a **finite certification horizon**, not a prediction that an actual system becomes unsafe at time \(T\). It identifies when the specified verification process can no longer establish that the constraint remains satisfied.
+This is a **finite certification horizon**, not a prediction that an actual system becomes unsafe at time $$T$$. It identifies when the specified verification process can no longer establish that the constraint remains satisfied.
 
 The broader co-development condition is more demanding because uncertainty, human competence, and evaluation quality may also evolve. Growth in verification throughput is insufficient if the evaluation process loses its ability to detect consequential failures.
 
@@ -356,28 +357,28 @@ This definition emphasizes performance rather than institutional identity.
 
 ### 5.2. Correlation and effective sample size
 
-Suppose a panel contains \(n\) evaluators with standardized, equal-variance errors and common pairwise correlation \(\rho\).
+Suppose a panel contains $$n$$ evaluators with standardized, equal-variance errors and common pairwise correlation $$\rho$$.
 
 The variance of the mean evaluation error is:
 
-\[
+$$
 \operatorname{Var}(\bar e)
 =
 \frac{\sigma^2}{n}[1+(n-1)\rho].
-\]
+$$
 
 The corresponding variance-equivalent effective sample size is:
 
-\[
+$$
 \boxed{
 n_{\mathrm{eff}}=
 \frac{n}{1+(n-1)\rho}.
 }
-\]
+$$
 
 The expression shows why increasing the number of nominal evaluators does not necessarily provide an equivalent increase in independent information.
 
-When evaluators are independent, \(\rho=0\), and the effective sample size equals the actual number of evaluators. When errors are perfectly correlated, the entire panel provides the variance-equivalent information of one evaluator.
+When evaluators are independent, $$\rho=0$$, and the effective sample size equals the actual number of evaluators. When errors are perfectly correlated, the entire panel provides the variance-equivalent information of one evaluator.
 
 The expression assumes exchangeable correlation and equal error variance. It is not a general measure of majority-vote accuracy or an estimate of consequential failure detection.
 
@@ -413,13 +414,13 @@ The AI–AI error correlation was fixed at the published value of 0.21 from Hoss
 
 These human-related correlations were not estimated from the published studies. They were introduced to examine how the conclusions depend on presently unmeasured quantities.
 
-For a panel with correlation matrix \(R\), assuming standardized equal-variance errors, the effective sample size is:
+For a panel with correlation matrix $$R$$, assuming standardized equal-variance errors, the effective sample size is:
 
-\[
+$$
 n_{\mathrm{eff}}
 =
 \frac{n^2}{\mathbf{1}^{\mathsf T}R\mathbf{1}}.
-\]
+$$
 
 The resulting sensitivity analysis shows substantial variation in the informational benefit of human participation.
 
@@ -447,17 +448,17 @@ Croxford and colleagues reported average review times of approximately 600 secon
 
 For the sensitivity calculation, we assume a physician labor rate of $300 per hour. Under this assumption, a ten-minute physician review costs $50 in labor. This is a modeling assumption, not a physician-review cost measured by the study.
 
-If every case is evaluated by one AI judge and a random proportion \(p\) receives an additional physician review, the estimated cost per case is:
+If every case is evaluated by one AI judge and a random proportion $$p$$ receives an additional physician review, the estimated cost per case is:
 
-\[
+$$
 C(p)=0.05+50p.
-\]
+$$
 
 The total reviewer work per case is:
 
-\[
+$$
 W(p)=22+600p
-\]
+$$
 
 seconds, on average.
 

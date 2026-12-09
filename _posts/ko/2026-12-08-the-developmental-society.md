@@ -608,3 +608,14 @@ date: 2026-12-08 10:00:00 -0500
 그러나 지혜와 소속감, 그리고 의미 있는 인간의 자율성이 풍요로부터 저절로 따라올 것이라고 가정할 수는 없다.
 
 **초인간적 지능의 가장 위대한 성취는 더 이상 인간을 필요로 하지 않는 문명을 만들어내는 것이 아니라, 인간이 자유롭게 자기 자신이 될 수 있고, 여전히 서로의 존재에서 의미를 발견하며, 공동의 운명을 스스로 결정할 수 있는 문명을 만들어내는 것이어야 한다.**
+
+---
+
+## 참고문헌
+
+- Chiang, T. (2000). [Catching crumbs from the table](https://www.nature.com/articles/35014679). *Nature*, 405, 517.
+- [Superhuman artificial intelligence can improve human decision-making by increasing novelty](https://doi.org/10.1073/pnas.2214840120). (2023). *Proceedings of the National Academy of Sciences*, 120, e2214840120.
+- [The dual edges of AI: Advancing knowledge while reducing diversity](https://doi.org/10.1093/pnasnexus/pgaf138). (2025). *PNAS Nexus*, 4, pgaf138.
+- Perdomo, J., Zrnic, T., Mendler-Dünner, C., & Hardt, M. (2020). [Performative Prediction](https://proceedings.mlr.press/v119/perdomo20a.html). *Proceedings of the 37th International Conference on Machine Learning*, 119, 7599–7609.
+- [The Capability Approach](https://plato.stanford.edu/entries/capability-approach/). *Stanford Encyclopedia of Philosophy*.
+- [Dewey's Political Philosophy](https://plato.stanford.edu/entries/dewey-political/). *Stanford Encyclopedia of Philosophy*.
